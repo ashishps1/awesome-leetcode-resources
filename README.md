@@ -2,7 +2,7 @@
   <img src="images/leetcode-repo-logo.png" width="350" height="200">
 </p>
 <p align="center">
-  <a href="https://blog.algomaster.io/">Join Free Newsletter</a>
+  <a href="https://algomaster.io/learn/dsa">Master DSA Patterns</a>
 </p>
 
 This repository contains awesome resources to learn Data Structures and Algorithms (DSA) and prepare for Coding interviews.
