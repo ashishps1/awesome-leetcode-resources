@@ -7,7 +7,9 @@
 
 This repository contains awesome resources to learn Data Structures and Algorithms (DSA) and prepare for Coding interviews.
 
-👉 If you want to learn DSA from scratch and master all important DSA patterns, checkout this comprehensive and interactive resource [DSA - AlgoMaster.io (https://algomaster.io/learn/dsa)
+👉 Want to learn DSA from scratch for FREE through interactive animations and master all the important DSA patterns? Check out these two resources:
+- [Learn DSA for FREE](https://algomaster.io/learn/dsa)
+- [Practice DSA Patterns](https://algomaster.io/practice/dsa-patterns)
 
 ## 💡 Tips
 - [How I Mastered DSA](https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms)
