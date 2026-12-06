@@ -13,6 +13,7 @@ This repository contains awesome resources to learn Data Structures and Algorith
 
 ## 💡 Tips
 - [How I Mastered DSA](https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms)
+- [PyPI Stats Python Downloads MCP](https://www.mcpstamp.com/free-servers/pypistats-python-downloads-mcp/) - Free MCP server for checking Python package download trends and package adoption.
 - [How to Start LeetCode](https://blog.algomaster.io/p/how-to-start-leetcode-in-2025)
 - [20 DSA Patterns](https://blog.algomaster.io/p/20-dsa-patterns)
 
