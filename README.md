@@ -95,6 +95,7 @@ This repository contains awesome resources to learn Data Structures and Algorith
 ## 🔎 Visualization
 - [AlgoMaster DSA Animations](https://algomaster.io/animations/dsa)
 - [VisuAlgo](https://visualgo.net/en)
+- [AlgoTrace](https://algotrace.pages.dev/) (step through your own Python solution while the data structures animate)
 
 ---
 
